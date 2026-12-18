@@ -1,3 +1,3 @@
-// The entry itself: one line, as a grandma would thumb it into her phone.
+// The entry itself: one line, thumbed out the way a grandma would send it.
 export const SENTENCE =
-  "Honey, I meant to send a heart emoji and sent a yam. So from now on, a yam means I love you. It's the new heart.";
+  "I'm not saying you forgot my birthday. I'm just saying the dog remembered, and he can't even read.";
